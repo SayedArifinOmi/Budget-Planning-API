@@ -1,0 +1,12 @@
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\BudgetPlanningAPI.BLL.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\BudgetPlanningAPI.BLL.pdb
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\BudgetPlanningAPI.DAL.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\EntityFramework.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\BudgetPlanningAPI.DAL.pdb
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\BudgetPlanningAPI.DAL.dll.config
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\bin\Debug\EntityFramework.xml
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\obj\Debug\BudgetPlanningAPI.BLL.csproj.AssemblyReference.cache
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\obj\Debug\BudgetPlanningAPI.BLL.csproj.CoreCompileInputs.cache
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\obj\Debug\BudgetPlanningAPI.BLL.csproj.CopyComplete
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\obj\Debug\BudgetPlanningAPI.BLL.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.BLL\obj\Debug\BudgetPlanningAPI.BLL.pdb

@@ -1,0 +1,15 @@
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\BudgetPlanningAPI.DAL.dll.config
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\BudgetPlanningAPI.DAL.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\BudgetPlanningAPI.DAL.pdb
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\EntityFramework.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\EntityFramework.xml
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.csproj.AssemblyReference.cache
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.Migrations.InitialCreate.resources
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.csproj.GenerateResource.cache
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.csproj.CoreCompileInputs.cache
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.csproj.CopyComplete
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.dll
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.pdb
+D:\BudgetPlanningAPI\BudgetPlanningAPI.DAL\obj\Debug\BudgetPlanningAPI.DAL.Migrations.AddUploadedFile.resources
